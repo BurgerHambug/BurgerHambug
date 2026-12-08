@@ -1,1 +1,2 @@
-[깃주소](https://github.com/BurgerHambug/BurgerHambug/blob/main/README.md)
+[깃주소](https://www.youtube.com/)
+
