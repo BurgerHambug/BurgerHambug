@@ -1,7 +1,4 @@
-- [x] hi
-- [ ] not hi
-
-|햄버거|음료|
-|---|----|
-|치즈버거|콜라|
-|크리스피버거|사이다|
+"javascript
+const name = "HamBurger"
+console.log("hi" + name );
+"
