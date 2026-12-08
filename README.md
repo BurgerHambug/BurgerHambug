@@ -1,4 +1,1 @@
-```javascript
-const name = "HamBurger"
-console.log("hi" + name );
-```
+[깃주소](https://github.com/BurgerHambug/BurgerHambug/blob/main/README.md)
